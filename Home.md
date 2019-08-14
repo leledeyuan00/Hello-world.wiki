@@ -12,7 +12,7 @@
 
 安装依赖项
 
-`sudo apt-get install python-nautilus python-configobj python-gtk2 python-glade2 python-svn python-dbus python-dulwich subversion meld`
+`sudo apt-get install python-nautilus python-configobj python-gtk2 python-glade2 python-svn python-dbus python-dulwich subversion meld python3-tk`
 
 将 etc/apt/resource.list 更改为下面中的内容
 
@@ -34,3 +34,6 @@ sudo apt update
 
 `sudo reboot`
 
+如果出现"Meld requires pygobject vision 3.30 or higher"
+
+`sudo pip install --upgrade PyGObject`
